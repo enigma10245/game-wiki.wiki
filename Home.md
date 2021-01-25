@@ -1,1 +1,1 @@
-Welcome to the game-wiki wiki!
+ようこそ to the game-wiki wiki!
