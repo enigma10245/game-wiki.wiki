@@ -16,9 +16,9 @@
 ・ボーンも自動で入るので、後からアニメーションを編集することも可能。<br>
 
 ## インポート設定<br>
-### [Unity公式のマニュアル](https://docs.unity3d.com/ja/2018.4/Manual/ImportingModelFiles.html)<br>
+### [Unity公式のマニュアル(Uniry)](https://docs.unity3d.com/ja/2018.4/Manual/ImportingModelFiles.html)<br>
 ・モデルのインポート方法が載っている。<br>
 ・タブの名前がデフォルトの英語表示なので、Unityを完全日本語化した場合は注意。<br>
-### [アセットストアからのインポート方法](https://techacademy.jp/magazine/9344)<br>
+### [アセットストアからのインポート方法(テックアカデミー)](https://techacademy.jp/magazine/9344)<br>
 ・Unity内でアセットストアにアクセスして、インポートする方法が載っている。<br>
 ・ページ内に画面のスクショがあり、公式マニュアルと比べると分かりやすい。<br>
