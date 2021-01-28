@@ -7,6 +7,10 @@
 ### [Free3D](https://free3d.com/)<br>
 ・チーム制作で使用した３Ｄをダウンロードしたサイト。<br>
 ・基本無料で、BlenderやMaya、Obj等様々な形式ファイルの３ＤＣＧがダウンロードできる。<br>
+###[mixamo](https://www.mixamo.com/#/)<br>
+・３Ｄをインポートして、アニメーションを付けることができる。<br>
+・但し、左右対称でなければ真ん中がズレておかしくなってしまう。<br>
+・ボーンも自動で入るので、後からアニメーションを編集することも可能。<br>
 
 ## インポート設定<br>
 ### [Unity公式のマニュアル](https://docs.unity3d.com/ja/2018.4/Manual/ImportingModelFiles.html)<br>
