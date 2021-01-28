@@ -2,6 +2,9 @@
 
 ## 魔王魂
 ### リンク:https://maoudamashii.jokersounds.com/
+#### フリー音源と言えばこのサイト、と言われるほどに有名な魔王魂。
+
 
 ## 効果音ラボ
 ### リンク:https://soundeffect-lab.info/
+#### SEに特化し、高い品質を誇る。
