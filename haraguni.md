@@ -6,6 +6,7 @@
 ・Unityの色んなAssetがある。<br>
 ・Unity内でアクセスできる。<br>
 ### [Free3D](https://free3d.com/)<br>
+<img width="942" alt="us" src="https://user-images.githubusercontent.com/44308602/106178152-c1612280-61dc-11eb-9344-6da44ec9f57c.png"><br>
 ・チーム制作で使用した３Ｄをダウンロードしたサイト。<br>
 ・基本無料で、BlenderやMaya、Obj等様々な形式ファイルの３ＤＣＧがダウンロードできる。<br>
 ### [mixamo](https://www.mixamo.com/#/)<br>
