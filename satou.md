@@ -2,8 +2,10 @@
 ***
 ## 魔王魂
 #### フリー音源と言えばこのサイト、と言われるほどに有名な魔王魂。
-### リンク:https://maoudamashii.jokersounds.com/
+
+<a href ="https://maoudamashii.jokersounds.com/">
 <img src="https://maoudamashii.jokersounds.com/images/header.png" width="300">  
+</a>
 
 ***
 ## 効果音ラボ
