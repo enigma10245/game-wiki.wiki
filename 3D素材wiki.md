@@ -17,7 +17,7 @@
 
 # アニメーション
 ## mixamo　[[https://www.mixamo.com/](https://www.mixamo.com/)]　（会員登録が必要）
-#### 3Dモデルを「UPLOAD CHARACTER」でインポートして、モデルに様々なアニメーションを付けて「DOWNLOAD」で保存できる。（FBX,OBJ,ZIPのみ対応）
+#### 3Dモデルを「UPLOAD CHARACTER」でインポートして、<br>モデルに様々なアニメーションを付けて「DOWNLOAD」で保存できる。（FBX,OBJ,ZIPのみ対応）
 #### インポートするモデルは、左右対称じゃないと真ん中の軸がずれておかしくなってしまうので注意。
 #### 右の「Mirror」で左右反転させたり、「In Place」で位置を固定させたり、フレームを調整できる。
 #### アニメーション名は日本語非対応なので注意。
