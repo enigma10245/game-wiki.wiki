@@ -24,3 +24,15 @@
 <img width="959" alt="us" src="https://user-images.githubusercontent.com/44308602/106292947-ca133080-6290-11eb-92ee-79ee45c8f696.png">
 
 # 3Dモデル作成
+## Blender [[https://www.blender.org/](https://www.blender.org/)]
+#### ３Ｄモデリングだけでなく、アニメーションの作成やシミュレーション等いろいろなことができる。
+#### テンキーやマウスのホイールで視点移動ができ、選択は右クリック。
+<img width="960" alt="us" src="https://user-images.githubusercontent.com/44308602/106296667-4f98df80-6295-11eb-92b2-c895e0044db9.png">
+
+## Tinkercad [[https://www.tinkercad.com/](https://www.tinkercad.com/)]
+#### ３Ｄ経験のない子供のために作られたソフトウェア。
+#### ドラッグ＆ドロップで簡単にオブジェクトを置ける。
+#### ブラウザで動かせるので、インストールする必要がない。
+<img width="960" alt="us" src="https://user-images.githubusercontent.com/44308602/106297595-36446300-6296-11eb-999f-1793ae992abb.png">
+
+##  [[]()]
