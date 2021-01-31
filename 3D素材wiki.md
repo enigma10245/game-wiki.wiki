@@ -1,9 +1,8 @@
 # 3Dモデル
 
 ## Unity Asset Store [[https://assetstore.unity.com/](https://assetstore.unity.com/)]  
-#### Unityで作るなら必見。
-#### 素材が豊富でアニメーション込みのものも多いので  
-#### おすすめです！
+#### Unityで作るなら必見。素材が豊富でアニメーション込みのものも多いのでおすすめです！  
+#### assetによってサポートされているUnityのバージョンが違うのでダウンロードする前に確認しましょう！
 ![a2e0b6b6e057643d51e431c9a7040e00](https://user-images.githubusercontent.com/44351427/106368468-fb712680-638c-11eb-9309-ae7d7824afe6.png)
 
 ## Free3D [[https://free3d.com/](https://free3d.com)]
