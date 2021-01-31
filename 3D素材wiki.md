@@ -39,8 +39,7 @@
 #### ３Ｄ経験のない子供のために作られたソフトウェア。
 #### ドラッグ＆ドロップで簡単にオブジェクトを置ける。
 #### ブラウザで動かせるので、インストールする必要がない。
-#### こちらのサイト[[https://www.pc-koubou.jp/magazine/44193](https://www.pc-koubou.jp/magazine/44193)]では、<br>
-必要なアカウントであるAutodeskの登録から詳しい使い方が掲載されています。
+#### こちらのサイト[[https://www.pc-koubou.jp/magazine/44193](https://www.pc-koubou.jp/magazine/44193)]では、<br>必要なアカウントであるAutodeskの登録から詳しい使い方が掲載されています。
 <img width="960" alt="us" src="https://user-images.githubusercontent.com/44308602/106297595-36446300-6296-11eb-999f-1793ae992abb.png">
 
 ##  [[]()]
