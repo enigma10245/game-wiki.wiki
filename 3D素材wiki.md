@@ -25,12 +25,14 @@
 #### インポートするモデルは、左右対称じゃないと真ん中の軸がずれておかしくなってしまうので注意。
 #### 右の「Mirror」で左右反転させたり、「In Place」で位置を固定させたり、フレームを調整できる。
 #### アニメーション名は日本語非対応なので注意。
+#### こちらのサイト[[https://modelinghappy.com/archives/26085](https://modelinghappy.com/archives/26085)]では詳しい説明や、Blenderでリグだけ取る方法も掲載されてます。
 <img width="959" alt="us" src="https://user-images.githubusercontent.com/44308602/106292947-ca133080-6290-11eb-92ee-79ee45c8f696.png">
 
 # 3Dモデル作成
 ## Blender [[https://www.blender.org/](https://www.blender.org/)]
 #### ３Ｄモデリングだけでなく、アニメーションの作成やシミュレーション等いろいろなことができる。
 #### テンキーやマウスのホイールで視点移動ができ、選択は右クリック。
+#### 操作方法や詳しい事は日本非公式サイト[[https://blender.jp/](https://blender.jp/)]がおすすめ。チュートリアルやコミュニティもあります。
 <img width="960" alt="us" src="https://user-images.githubusercontent.com/44308602/106296667-4f98df80-6295-11eb-92b2-c895e0044db9.png">
 
 ## Tinkercad [[https://www.tinkercad.com/](https://www.tinkercad.com/)]
