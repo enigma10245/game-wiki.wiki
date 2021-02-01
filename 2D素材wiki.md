@@ -8,6 +8,7 @@
 #### 背景、マップチップ、エフェクト等、アクション向け素材が充実  
 #### EDGE等ツールでの描き方も一部ある  
 ![ゲーム素材制作wiki1部紹介](https://image01.seesaawiki.jp/g/i/game-sozai/c3c57c7d56ac36cb.gif)
+![ゲーム素材制作wiki1部紹介2](https://user-images.githubusercontent.com/44351249/106405926-0efabb00-647b-11eb-98b7-c3c3305b0ad5.gif)
 ## ドット絵世界 [[http://yms.main.jp/](http://yms.main.jp/)]  
 #### マップチップ、キャラクター等、RPG向け  
 #### 特にマップチップが充実。森、草原、洞窟、海、町…など色々作れる  
