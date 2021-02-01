@@ -3,7 +3,7 @@
 #### モンスター、マップチップ、顔グラフィック、エフェクト等RPG向け素材が充実  
 #### 有料、無料に素材が分かれているが無料も素材が豊富  
 #### ドット絵ツールのEDGEの機能紹介も一部ある  
-![白螺子屋](http://hi79.web.fc2.com/img/banner.png)
+![白螺子屋使用例](http://hi79.web.fc2.com/material/map/sample/sample_chip01.png)
 ## ゲーム素材制作wiki [[https://seesaawiki.jp/game-sozai/d/%a5%c8%a5%c3%a5%d7%a5%da%a1%bc%a5%b8](https://seesaawiki.jp/game-sozai/d/%a5%c8%a5%c3%a5%d7%a5%da%a1%bc%a5%b8)]
 #### 背景、マップチップ、エフェクト等、アクション向け素材が充実  
 #### EDGE等ツールでの描き方も一部ある  
