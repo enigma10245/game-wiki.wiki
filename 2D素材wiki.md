@@ -21,7 +21,7 @@
 ## ヤマンチュゲーム研究所[[http://www.ob2.aitai.ne.jp/~owl/index.html](http://www.ob2.aitai.ne.jp/~owl/index.html)]
 #### キャラクター、アイテム、マップチップ、アクション、RPG向け  
 #### 数は少なめ  
-![ヤマンチュゲーム研究所](http://www.ob2.aitai.ne.jp/~owl/yama_banner.bmp)
+![ヤマンチュゲーム研究所1部紹介](http://www.ob2.aitai.ne.jp/~owl/material/img/act_01.gif)
 ## 尾羽の小屋 [[http://obane.tuzikaze.com/index.html](http://obane.tuzikaze.com/index.html)]
 #### マップチップ、キャラクター、アイコン等RPG向け  
 #### ウディタ向け素材だがそれ以外でも使用可とのこと  
