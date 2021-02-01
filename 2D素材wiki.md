@@ -16,7 +16,7 @@
 ## ひみつ [[http://uros.web.fc2.com/frame.html](http://uros.web.fc2.com/frame.html)]  
 #### マップチップ、エフェクト、キャラクター等、RPG向け  
 #### ウディタ(WOLF RPG エディタ)用に作られてはいるが他のツールでも使ってよいの事  
-![ひみつ](http://uros.web.fc2.com/icon/secert_banner1.png)
+![ひみつ使用例1](http://uros.web.fc2.com/systemgraphic/sspause1.gif)
 ## ヤマンチュゲーム研究所[[http://www.ob2.aitai.ne.jp/~owl/index.html](http://www.ob2.aitai.ne.jp/~owl/index.html)]
 #### キャラクター、アイテム、マップチップ、アクション、RPG向け  
 #### 数は少なめ  
