@@ -12,7 +12,8 @@
 #### マップチップ、キャラクター等、RPG向け  
 #### 特にマップチップが充実。森、草原、洞窟、海、町…など色々作れる  
 #### ドアのオブジェクトは開くアニメーションもつけられる  
-![ドット絵世界使用例1](http://yms.main.jp/sozai1/tile_inside_f1/sample_insidef1/castletown_inside9.png)  
+![ドット絵世界使用例1](http://yms.main.jp/sozai1/tile_inside_f1/sample_insidef1/castletown_inside9.png)
+![ドット絵世界使用例](https://user-images.githubusercontent.com/44351249/106405810-bb886d00-647a-11eb-88a6-4e6c29cecece.gif)  
 ## ひみつ [[http://uros.web.fc2.com/frame.html](http://uros.web.fc2.com/frame.html)]  
 #### マップチップ、エフェクト、キャラクター等、RPG向け  
 #### ウディタ(WOLF RPG エディタ)用に作られてはいるが他のツールでも使ってよいの事  
