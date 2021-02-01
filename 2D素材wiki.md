@@ -34,6 +34,7 @@
 ## イラストボックス[[https://www.illust-box.jp/](https://www.illust-box.jp/)]
 #### 人物、マーク等RPG向け
 #### 会員登録が必要。登録をしてイラスト投稿者に対して一言コメント(15文字以上)を記入することでダウンロードが可能
+![sozai_image_125295](https://user-images.githubusercontent.com/44043402/106415497-a1f31f80-6492-11eb-95a1-f7b24d4ba7aa.png)
 ***
 # どちらも配布
 ## MGS技研 [[https://mgshellc.com/](https://mgshellc.com/)]
