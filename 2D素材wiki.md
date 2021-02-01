@@ -36,5 +36,16 @@
 #### 会員登録が必要。登録をしてイラスト投稿者に対して一言コメント(15文字以上)を記入することでダウンロードが可能
 ***
 # どちらも配布
-
+## MGS技研 [[https://mgshellc.com/](https://mgshellc.com/)]
+#### エネミー、UI、エフェクト、背景等、RPG、アクション向け  
+#### 背景はループ画像もありアクションゲーム制作に向いている  
+![MGS技研](https://mgshellc.com/img/gikenbanner.png) 
+## ぴぽや倉庫 [[https://pipoya.net/sozai/](https://pipoya.net/sozai/)]
+#### マップチップ、キャラクター、エフェクト等、RPG向け  
+#### 有料、無料に素材が分かれているが無料も素材が豊富  
+RPG向け戦闘エフェクトが豊富  
+![ぴぽや倉庫](https://pipoya.net/sozai/wp-content/uploads/2018/07/piposouko-logo-1.gif)
+## シュガーポット別館 [[http://sugarpot2.fc2web.com/)](http://sugarpot2.fc2web.com/)]
+#### マップチップ、エフェクト、キャラクター等、RPG向け  
+#### 基本的なRPG素材がそろっている  
 ***
