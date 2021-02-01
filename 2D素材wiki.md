@@ -26,7 +26,7 @@
 #### マップチップ、キャラクター、アイコン等RPG向け  
 #### ウディタ向け素材だがそれ以外でも使用可とのこと  
 #### RPG向け素材がとにかく豊富。ビル、学校など現代舞台の素材もある  
-![obane](http://obane.tuzikaze.com/banner.png)  
+![尾羽の小屋使用例](http://obane.tuzikaze.com/material/mapchip/CoalMine1_sample.png)  
 ***
 # イラスト系  
 
