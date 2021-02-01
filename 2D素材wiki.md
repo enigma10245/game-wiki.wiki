@@ -7,6 +7,7 @@
 ## ゲーム素材制作wiki [[https://seesaawiki.jp/game-sozai/d/%a5%c8%a5%c3%a5%d7%a5%da%a1%bc%a5%b8](https://seesaawiki.jp/game-sozai/d/%a5%c8%a5%c3%a5%d7%a5%da%a1%bc%a5%b8)]
 #### 背景、マップチップ、エフェクト等、アクション向け素材が充実  
 #### EDGE等ツールでの描き方も一部ある  
+![ゲーム素材制作wiki1部紹介](https://image01.seesaawiki.jp/g/i/game-sozai/c3c57c7d56ac36cb.gif)
 ## ドット絵世界 [[http://yms.main.jp/](http://yms.main.jp/)]  
 #### マップチップ、キャラクター等、RPG向け  
 #### 特にマップチップが充実。森、草原、洞窟、海、町…など色々作れる  
