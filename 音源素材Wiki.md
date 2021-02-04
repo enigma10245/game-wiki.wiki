@@ -8,7 +8,7 @@
 ### [煉獄庭園 ](#煉獄庭園)
 ### [DOVA-SYNDROME ](#DOVA-SYNDROME)  
 ### [nakano sound ](#nakanosound)  
-
+### [MUSiX51 ](#MUSiX51)
 
 ## [魔王魂](https://maoudamashii.jokersounds.com/)  
 #### 言わずと知れたフリー音楽素材サイト。昨今の動画などでもここの音源を数多く聞いたことだろう。  
@@ -46,4 +46,9 @@
 ![キャプチャ6](https://user-images.githubusercontent.com/45446402/106966469-c13ac700-6788-11eb-8781-e108ba94ec2f.PNG)  
 [↑ページトップへ](#音源素材リンク)  
 
+## [MUSiX51](https://musix51.com/?transactionid=9d761d5be0ba7a983d36aa30ca06aa1c43f22901)
+#### 今までのサイトとは違い、会員登録制の有料音源配布サイト。魔王魂プロデュースの売り文句通り、高品質かつ、他に類を見ない類の音源が揃っている。  
+#### 加工・改変については規定はないが、音源そのものが有料の物であるため、扱いには気を付けなければならない。また、作曲依頼等の発注も可能。  
+![キャプチャ9](https://user-images.githubusercontent.com/45446402/106967281-3ce94380-678a-11eb-9904-20c1df1b7008.PNG)  
+[↑ページトップへ](#音源素材リンク)  
 
