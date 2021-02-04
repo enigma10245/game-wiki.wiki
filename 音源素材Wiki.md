@@ -7,7 +7,7 @@
 ### [効果音ラボ ](#効果音ラボ)
 ### [煉獄庭園 ](#煉獄庭園)
 ### [DOVA-SYNDROME ](#DOVA-SYNDROME)  
-### [nakano sound ](#nakanosound)  
+### [nakanosound ](#nakanosound)  
 ### [MUSiX51 ](#MUSiX51)
 
 ## [魔王魂](https://maoudamashii.jokersounds.com/)  
