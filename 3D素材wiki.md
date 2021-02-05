@@ -57,7 +57,8 @@
 <img width="960" alt="us" src="https://user-images.githubusercontent.com/44308602/106297595-36446300-6296-11eb-999f-1793ae992abb.png">
 
 ## metasequoia [[https://www.metaseq.net/jp/](https://www.metaseq.net/jp/)]
-#### 
-#### 
-#### 
+#### 日本製の３Dモデラーで、使い勝手が良い。
+#### 無料の場合機能が制限されているが、５０００円以上で機能制限をなくせる。
+#### オブジェクトの肉付けがしやすく、ボーンやナーフもつけることができる。
+#### 情報は古いものの、使い方講座を作っているサイトもある。[[https://howto.clip-studio.com/library/categories/view/metasequoia](https://howto.clip-studio.com/library/categories/view/metasequoia)]
 ![v460_01](https://user-images.githubusercontent.com/44308602/106978628-f4d51b80-679f-11eb-8319-df6b6ce83bef.png)
