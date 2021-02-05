@@ -28,7 +28,7 @@
 #### 指示があるので書きましょう！
 ![1d0941aadfcfa170e2d72f8ea5c0cef4](https://user-images.githubusercontent.com/44351427/106173467-4cd7b500-61d7-11eb-93a3-378b7ed66d80.png)
 
-## cgtrader [[https://www.cgtrader.com/)]
+## cgtrader [[https://www.cgtrader.com/](https://www.cgtrader.com/)]
 #### 無料の作品が多い
 #### ジャンルごとに検索できるので良い
 #### 英語のサイトなので注意が必要 
