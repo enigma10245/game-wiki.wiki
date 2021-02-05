@@ -44,7 +44,7 @@
 <img width="959" alt="us" src="https://user-images.githubusercontent.com/44308602/106292947-ca133080-6290-11eb-92ee-79ee45c8f696.png">
 
 # 3Dモデル作成
-| / | 使いやすさ |　　|　　|
+||　使いやすさ　|　機能の多さ　|　　|
 | ------------- | ------------- | ------------- | ------------- |
 |　Blender　|   |　　|　　|
 |　Tinkercad 　|   |　　|　　|
