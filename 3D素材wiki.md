@@ -9,7 +9,7 @@
 #### ・[mixamo](#mixamohttpswwwmixamocom会員登録が必要)
 #### ・[Blender](#blender-httpswwwblenderorg)
 #### ・[Tinkercad](#tinkercad-httpswwwtinkercadcom会員登録が必要)
-#### ・[metasequoia](#metasequoia )
+#### ・[metasequoia](#metasequoia-httpwwwmetaseqnetjp)
 
 ## Unity Asset Store [[https://assetstore.unity.com/](https://assetstore.unity.com/)]  
 #### Unityで作るなら必見。素材が豊富でアニメーション込みのものも多いのでおすすめです！  
