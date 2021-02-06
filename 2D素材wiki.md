@@ -10,9 +10,9 @@
 #### ・[イラストボックス ](#イラストボックス-httpswwwillust-boxjp)
 #### ・[イラストAC ](#イラストAC-httpswwwac-illustcom)
 ## どちらも配布
-#### ・[MGS技研 ](#MGS技研)
-#### ・[ぴぽや倉庫 ](#ぴぽや倉庫)
-#### ・[シュガーポット別館 ](#シュガーポット別館)
+#### ・[MGS技研 ](#MGS技研-httpsmgshellccom)
+#### ・[ぴぽや倉庫 ](#ぴぽや倉庫-httpspipoyanetsozai)
+#### ・[シュガーポット別館 ](#シュガーポット別館-httpsugarpot2fc2webcom)
 ## ドット絵制作ツール
 #### ・[EDGE ](#EDGE-httptakabosoftcomedge)
 #### ・[Aseprite ](#Aseprite-httpsstoresteampoweredcomapp431730Asepriteljapanese)
