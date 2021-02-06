@@ -56,13 +56,17 @@
 ## MGS技研 [[https://mgshellc.com/](https://mgshellc.com/)]
 #### エネミー、UI、エフェクト、背景等、RPG、アクション向け  
 #### 背景はループ画像もありアクションゲーム制作に向いている  
-![MGS技研](https://mgshellc.com/img/gikenbanner.png) 
+![MGS技研例](https://mgshellc.com/tkmvmaterials/documents/title/mvtitle002.png)  
+![MGS技研例2](https://user-images.githubusercontent.com/44351249/107127799-ec91f300-68fb-11eb-9eae-77b878b3b560.gif)
 ## ぴぽや倉庫 [[https://pipoya.net/sozai/](https://pipoya.net/sozai/)]
 #### マップチップ、キャラクター、エフェクト等、RPG向け  
 #### 有料、無料に素材が分かれているが無料も素材が豊富  
 RPG向け戦闘エフェクトが豊富  
-![ぴぽや倉庫](https://pipoya.net/sozai/wp-content/uploads/2018/07/piposouko-logo-1.gif)
+![ぴぽや倉庫例](https://pipoya.net/sozai/wp-content/uploads/2018/07/f4d3d83e4d424e2b649e2ba944510fe5.jpeg)  
+![ぴぽや倉庫例2](https://pipoya.net/sozai/wp-content/uploads/2018/07/pipo-airship01_sample.gif)
 ## シュガーポット別館 [[http://sugarpot2.fc2web.com/)](http://sugarpot2.fc2web.com/)]
 #### マップチップ、エフェクト、キャラクター等、RPG向け  
 #### 基本的なRPG素材がそろっている  
+![シュガーポット別館例](http://sugarpot2.fc2web.com/sozai/magic/efe_wind02anm.gif)  
+
 ***
