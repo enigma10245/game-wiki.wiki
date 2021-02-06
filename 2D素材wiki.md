@@ -1,21 +1,21 @@
 # 目次 
 ## ドット絵系  
-#### ・[白螺子屋 ](#白螺子屋)
+#### ・[白螺子屋 ](#白螺子屋-httphi79webfc2com)
 #### ・[ゲーム素材制作wiki ](#ゲーム素材制作wiki)
-#### ・[ドット絵世界 ](#ドット絵世界)
-#### ・[ひみつ ](#ひみつ)
-#### ・[ヤマンチュゲーム研究所 ](#ヤマンチュゲーム研究所)  
-#### ・[尾羽の小屋 ](#尾羽の小屋)  
+#### ・[ドット絵世界 ](#ドット絵世界-httpymsmainjp)
+#### ・[ひみつ ](#ひみつ-httpuroswebfc2comframehtml)
+#### ・[ヤマンチュゲーム研究所 ](#ヤマンチュゲーム研究所-httpwwwob2aitainejpowlindexhtml)  
+#### ・[尾羽の小屋 ](#尾羽の小屋-httpobanetuzikazecomindexhtml)  
 ## イラスト系
-#### ・[イラストボックス ](#イラストボックス)
-#### ・[イラストAC ](#イラストAC)
+#### ・[イラストボックス ](#イラストボックス-httpswwwillust-boxjp)
+#### ・[イラストAC ](#イラストAC-httpswwwac-illustcom)
 ## どちらも配布
 #### ・[MGS技研 ](#MGS技研)
 #### ・[ぴぽや倉庫 ](#ぴぽや倉庫)
 #### ・[シュガーポット別館 ](#シュガーポット別館)
 ## ドット絵制作ツール
-#### ・[EDGE ](#EDGE)
-#### ・[Aseprite ](#Aseprite)
+#### ・[EDGE ](#EDGE-httptakabosoftcomedge)
+#### ・[Aseprite ](#Aseprite-httpsstoresteampoweredcomapp431730Asepriteljapanese)
 # ドット絵系  
 ## 白螺子屋 [[http://hi79.web.fc2.com/](http://hi79.web.fc2.com/)]
 #### モンスター、マップチップ、顔グラフィック、エフェクト等RPG向け素材が充実  
