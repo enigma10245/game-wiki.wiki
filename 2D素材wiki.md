@@ -81,15 +81,17 @@ RPG向け戦闘エフェクトが豊富
 #### レイヤ機能（最大１２８枚）  
 #### ショートカットを自由に変更できる
 #### 初心者から上級者まで幅広く使える  
+#### [使い方の参考ブロマガ](https://ch.nicovideo.jp/mustard/blomaga/ar1549576)
 ![EDGEスクリーンショット](https://user-images.githubusercontent.com/44351249/107129723-c031a300-690a-11eb-989b-201340d3d4ea.png)  
 ## Aseprite [[https://store.steampowered.com/app/431730/Aseprite/?l=japanese](https://store.steampowered.com/app/431730/Aseprite/?l=japanese)]  
-#### 有料(Steamで1,480円。公式サイトに無料体験版あり)  
+#### 有料(Steamで1,480円。[公式サイト](https://www.aseprite.org/)に無料体験版あり)  
 #### アニメーションの制作に長けている  
 #### 通常の動画作成のようにタイムライン形式でのアニメーション作成、再生・逆再生での確認
 #### ある範囲のフレームに名前を付けてタグ付け  
 #### アニメーションを一つの画像(スプライトシート)に変換  
 #### 逆にスプライトシートからアニメーションを作成  
 #### 単なるドット絵作成ツールとしてみても、パレット機能は当然のこと、便利な機能を数多く有している 
-#### 日本語サポートされていないので注意。ただし有志の手によって日本語化が可能に  
+#### 日本語サポートされていないので注意。[ただし有志の手によって日本語化が可能に](https://hakolife.net/aseprite/startup/howtochangeja.php)  
+#### [使い方の参考ブログ](https://yuzuyu3.com/category/pixel-art/aseprite/)  
 ![Aseprite_Gif](https://user-images.githubusercontent.com/44351249/107129607-eb67c280-6909-11eb-8c87-55c8c8f257c6.gif)  
 ***
